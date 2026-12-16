@@ -18,9 +18,9 @@
     "dependencies": {
         "@resvg/resvg-js": "^2.6.2",
         "@tailwindcss/vite": "^4.3.5",
-        "astro": "^7.4.13",
-        "postcss": "^8.5.34",
-        "satori": "^0.63.2",
+        "astro": "^7.5.1",
+        "postcss": "^8.5.35",
+        "satori": "^0.65.0",
         "tailwindcss": "^4.0.0",
         "yaml": "^2.9.1"
     },
